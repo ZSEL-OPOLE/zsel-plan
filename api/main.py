@@ -2,17 +2,22 @@
 
 from __future__ import annotations
 
+import json
+import os
 import sys
+import threading
 from datetime import date
 from pathlib import Path
 from typing import Annotated
 
-from fastapi import FastAPI, HTTPException, Query, Response
+from fastapi import Depends, FastAPI, HTTPException, Query, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.openapi.docs import get_swagger_ui_html
 from prometheus_fastapi_instrumentator import Instrumentator
 
 # Upewnij się, że solver jest w PYTHONPATH
 sys.path.insert(0, str(Path(__file__).parent.parent))
+from api.auth import admin_user, current_user, user_or_ical_token
 from api.ical import build_ical
 from api.models import LessonOut, SolveRequest, SolveResponse
 from solver.solver import Instance
@@ -22,16 +27,63 @@ app = FastAPI(
     title="ZSEL Plan Lekcji API",
     description="OR-Tools CP-SAT solver dla tygodniowego planu lekcji + iCal export do Nextcloud Calendar",
     version="1.0.0",
-    docs_url="/docs",
+    # /docs i /openapi.json domyslnie wylaczone (S-04); wlaczane tylko PLAN_DOCS_ENABLED=1 (dev),
+    # obslugiwane nizej wlasnymi trasami, by flaga byla czytana przy zadaniu.
+    docs_url=None,
     redoc_url=None,
+    openapi_url=None,
 )
 
+# CORS tylko dla wlasnych hostow (S-04); nadpisanie: PLAN_CORS_ORIGINS (po przecinku).
+_DEFAULT_CORS = (
+    "https://tb.zsel.opole.pl,https://plan.zsel.opole.pl,https://portal.zsel.opole.pl"
+)
+CORS_ORIGINS = [
+    o.strip()
+    for o in os.environ.get("PLAN_CORS_ORIGINS", _DEFAULT_CORS).split(",")
+    if o.strip()
+]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=CORS_ORIGINS,
     allow_methods=["GET", "POST"],
-    allow_headers=["*"],
+    allow_headers=["Authorization", "Content-Type"],
+    allow_credentials=False,
 )
+
+
+def _docs_enabled() -> bool:
+    return os.environ.get("PLAN_DOCS_ENABLED", "").strip().lower() in (
+        "1",
+        "true",
+        "yes",
+    )
+
+
+@app.middleware("http")
+async def _metrics_only_internal(request: Request, call_next):
+    """/metrics tylko dla scrape z klastra: zapytanie przez proxy (Traefik dodaje X-Forwarded-*) -> 403."""
+    if request.url.path == "/metrics" and any(
+        h in request.headers
+        for h in ("x-forwarded-for", "x-forwarded-host", "x-real-ip")
+    ):
+        return Response("Forbidden", status_code=403)
+    return await call_next(request)
+
+
+@app.get("/openapi.json", include_in_schema=False)
+def openapi_json() -> Response:
+    if not _docs_enabled():
+        raise HTTPException(status_code=404, detail="Not Found")
+    return Response(content=json.dumps(app.openapi()), media_type="application/json")
+
+
+@app.get("/docs", include_in_schema=False)
+def swagger_docs() -> Response:
+    if not _docs_enabled():
+        raise HTTPException(status_code=404, detail="Not Found")
+    return get_swagger_ui_html(openapi_url="/openapi.json", title=app.title)
+
 
 Instrumentator().instrument(app).expose(
     app, endpoint="/metrics", include_in_schema=False
@@ -41,6 +93,9 @@ Instrumentator().instrument(app).expose(
 _last_plan: list[LessonOut] | None = None
 _last_days: list[str] = []
 
+# Tylko jedno rownoczesne liczenie solvera (CPU-ciezkie; ochrona przed DoS)
+_solve_lock = threading.Semaphore(1)
+
 
 @app.get("/health")
 def health() -> dict:
@@ -48,8 +103,21 @@ def health() -> dict:
 
 
 @app.post("/api/plan/solve", response_model=SolveResponse)
-def solve_plan(req: SolveRequest) -> SolveResponse:
-    """Wygeneruj plan lekcji z podanych wymagań."""
+def solve_plan(
+    req: SolveRequest, _admin: Annotated[dict, Depends(admin_user)]
+) -> SolveResponse:
+    """Wygeneruj plan lekcji z podanych wymagań (tylko administrator)."""
+    if not _solve_lock.acquire(blocking=False):
+        raise HTTPException(
+            status_code=429, detail="Solver jest zajety, sprobuj za chwile."
+        )
+    try:
+        return _solve_locked(req)
+    finally:
+        _solve_lock.release()
+
+
+def _solve_locked(req: SolveRequest) -> SolveResponse:
     global _last_plan, _last_days
 
     rooms_sets = {sala: set(prz) for sala, prz in req.rooms.items()}
@@ -102,7 +170,7 @@ def solve_plan(req: SolveRequest) -> SolveResponse:
 
 
 @app.get("/api/plan/klasy")
-def list_klasy() -> list[str]:
+def list_klasy(_user: Annotated[dict, Depends(current_user)]) -> list[str]:
     """Zwróć listę klas z załadowanego planu."""
     if not _last_plan:
         raise HTTPException(
@@ -113,7 +181,7 @@ def list_klasy() -> list[str]:
 
 
 @app.get("/api/plan/nauczyciele")
-def list_nauczyciele() -> list[str]:
+def list_nauczyciele(_user: Annotated[dict, Depends(current_user)]) -> list[str]:
     """Zwróć listę nauczycieli z załadowanego planu."""
     if not _last_plan:
         raise HTTPException(
@@ -124,7 +192,9 @@ def list_nauczyciele() -> list[str]:
 
 
 @app.get("/api/plan/klasa/{klasa}")
-def get_plan_klasa(klasa: str) -> list[LessonOut]:
+def get_plan_klasa(
+    klasa: str, _user: Annotated[dict, Depends(current_user)]
+) -> list[LessonOut]:
     """Pobierz plan tygodniowy dla klasy."""
     if not _last_plan:
         raise HTTPException(status_code=404, detail="Brak załadowanego planu.")
@@ -137,7 +207,9 @@ def get_plan_klasa(klasa: str) -> list[LessonOut]:
 
 
 @app.get("/api/plan/nauczyciel/{nauczyciel}")
-def get_plan_nauczyciel(nauczyciel: str) -> list[LessonOut]:
+def get_plan_nauczyciel(
+    nauczyciel: str, _user: Annotated[dict, Depends(current_user)]
+) -> list[LessonOut]:
     """Pobierz plan tygodniowy dla nauczyciela."""
     if not _last_plan:
         raise HTTPException(status_code=404, detail="Brak załadowanego planu.")
@@ -152,6 +224,7 @@ def get_plan_nauczyciel(nauczyciel: str) -> list[LessonOut]:
 @app.get("/api/plan/ical/klasa/{klasa}")
 def ical_klasa(
     klasa: str,
+    _user: Annotated[dict, Depends(user_or_ical_token)],
     rok_start: Annotated[
         str | None,
         Query(description="Pierwszy poniedziałek roku szkolnego, format YYYY-MM-DD"),
@@ -180,6 +253,7 @@ def ical_klasa(
 @app.get("/api/plan/ical/nauczyciel/{nauczyciel}")
 def ical_nauczyciel(
     nauczyciel: str,
+    _user: Annotated[dict, Depends(user_or_ical_token)],
     rok_start: Annotated[
         str | None,
         Query(description="Pierwszy poniedziałek roku szkolnego, format YYYY-MM-DD"),
@@ -209,6 +283,7 @@ def ical_nauczyciel(
 
 @app.get("/api/plan/ical/all")
 def ical_all(
+    _user: Annotated[dict, Depends(user_or_ical_token)],
     rok_start: Annotated[str | None, Query()] = None,
 ) -> Response:
     """Pobierz pełny plan szkoły jako iCal."""

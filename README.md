@@ -40,7 +40,15 @@ python scripts/nc_subscribe_calendars.py \
 - `GET /api/plan/ical/klasa/{klasa}?rok_start=YYYY-MM-DD` — **iCal dla Nextcloud Calendar**
 - `GET /api/plan/ical/nauczyciel/{n}` — iCal dla nauczyciela
 - `GET /api/plan/ical/all` — cały plan szkoły (iCal)
-- `GET /docs` — Swagger UI
+- `GET /docs` — Swagger UI (tylko dev: `PLAN_DOCS_ENABLED=1`; domyślnie 404)
+
+## Uwierzytelnianie (S-04, 09.12.2026)
+Wszystkie `/api/plan/*` wymagają `Authorization: Bearer <JWT Authentik>`; `POST /api/plan/solve` tylko dla grup
+z `PLAN_ADMIN_GROUPS` (domyślnie `super-admin,admin`). `/health` publiczny; `/metrics` tylko bez nagłówków proxy
+(scrape z klastra); CORS tylko dla `PLAN_CORS_ORIGINS` (domyślnie tb/plan/portal). Zmienne:
+`PLAN_OIDC_ISSUER`, `PLAN_OIDC_AUDIENCE`, `PLAN_JWKS_URL` (opcj.), `PLAN_ADMIN_GROUPS`, `PLAN_ICAL_TOKEN` (opcj.,
+stały token `?token=` dla subskrypcji iCal), `PLAN_AUTH_DISABLED=1` (TYLKO dev/testy). Bez konfiguracji issuera API
+odpowiada 503 (fail-closed).
 
 ## Struktura
 - `solver/solver.py` — silnik CP-SAT (twarde+miękkie reguły). Rdzeń optymalizacji.

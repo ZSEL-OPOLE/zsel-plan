@@ -91,12 +91,19 @@ class TestHealthEndpoint:
 
 
 class TestDocs:
-    """Testy dostępności dokumentacji OpenAPI."""
+    """Testy dostępności dokumentacji OpenAPI (S-04: domyślnie wyłączona)."""
 
-    def test_docs_returns_200(self):
-        """GET /docs → 200 (Swagger UI dostępne)."""
-        resp = client.get("/docs")
-        assert resp.status_code == 200
+    def test_docs_disabled_by_default(self, monkeypatch):
+        """GET /docs i /openapi.json → 404 bez PLAN_DOCS_ENABLED."""
+        monkeypatch.delenv("PLAN_DOCS_ENABLED", raising=False)
+        assert client.get("/docs").status_code == 404
+        assert client.get("/openapi.json").status_code == 404
+
+    def test_docs_enabled_by_flag(self, monkeypatch):
+        """PLAN_DOCS_ENABLED=1 (dev) → Swagger UI i schemat dostępne."""
+        monkeypatch.setenv("PLAN_DOCS_ENABLED", "1")
+        assert client.get("/docs").status_code == 200
+        assert client.get("/openapi.json").status_code == 200
 
 
 # ===========================================================================
@@ -526,17 +533,24 @@ class TestCORS:
         resp = client.options(
             "/health",
             headers={
-                "Origin": "https://portal.zsel.opole.pl",
+                "Origin": "https://tb.zsel.opole.pl",
                 "Access-Control-Request-Method": "GET",
             },
         )
         # CORS preflight z Access-Control-Request-Method → CORSMiddleware odpowiada 200
         assert resp.status_code in (200, 204)
 
-    def test_cors_get_allows_all_origins(self):
-        """GET /health z nagłówkiem Origin zwraca Access-Control-Allow-Origin."""
+    def test_cors_get_allows_own_origin(self):
+        """GET /health z własnym originem zwraca Access-Control-Allow-Origin."""
+        resp = client.get("/health", headers={"Origin": "https://tb.zsel.opole.pl"})
+        assert resp.status_code == 200
+        assert (
+            resp.headers.get("access-control-allow-origin")
+            == "https://tb.zsel.opole.pl"
+        )
+
+    def test_cors_foreign_origin_not_allowed(self):
+        """Obcy origin nie dostaje Access-Control-Allow-Origin (S-04: nie '*')."""
         resp = client.get("/health", headers={"Origin": "https://app.example.com"})
         assert resp.status_code == 200
-        # TestClient z CORSMiddleware powinien dodać nagłówek
-        cors_header = resp.headers.get("access-control-allow-origin")
-        assert cors_header is not None, "Brak nagłówka Access-Control-Allow-Origin"
+        assert resp.headers.get("access-control-allow-origin") is None
