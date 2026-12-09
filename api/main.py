@@ -17,9 +17,18 @@ from prometheus_fastapi_instrumentator import Instrumentator
 
 # Upewnij się, że solver jest w PYTHONPATH
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from api.auth import admin_user, current_user, user_or_ical_token
+from api.auth import (
+    DEFAULT_ADMIN_GROUPS,
+    _csv,
+    _groups,
+    admin_user,
+    current_user,
+    user_or_ical_token,
+)
 from api.ical import build_ical
 from api.models import LessonOut, SolveRequest, SolveResponse
+from api.seed import load_seed, load_starter_plan
+from api.ui import UI_HTML
 from solver.solver import Instance
 from solver.solver import solve as _solve
 
@@ -95,6 +104,57 @@ _last_days: list[str] = []
 
 # Tylko jedno rownoczesne liczenie solvera (CPU-ciezkie; ochrona przed DoS)
 _solve_lock = threading.Semaphore(1)
+
+# Plan startowy (data/plan-startowy.json): API odpowiada danymi od razu po wdrozeniu, bez recznego /solve.
+_starter = load_starter_plan()
+if _starter:
+    _last_plan, _last_days = _starter
+
+
+@app.get("/", include_in_schema=False)
+def ui() -> Response:
+    """Prosty interfejs po polsku (dane pobiera z /api/plan/* na sesji uzytkownika)."""
+    return Response(content=UI_HTML, media_type="text/html; charset=utf-8")
+
+
+@app.get("/api/plan/me")
+def me(user: Annotated[dict, Depends(current_user)]) -> dict:
+    """Kim jestem i co mi wolno (do interfejsu)."""
+    g = _groups(user)
+    is_admin = bool(g & set(_csv("PLAN_ADMIN_GROUPS", DEFAULT_ADMIN_GROUPS)))
+    return {
+        "uzytkownik": user.get("preferred_username") or user.get("sub"),
+        "grupy": sorted(g),
+        "rola": "administrator planu" if is_admin else "podgląd planu",
+        "moze_edytowac": is_admin,
+        "plan_zaladowany": _last_plan is not None,
+    }
+
+
+@app.get("/api/plan/info")
+def info(_user: Annotated[dict, Depends(current_user)]) -> dict:
+    """Metadane danych startowych: wersja, liczba klas/nauczycieli/sal, dzwonki."""
+    s = load_seed()
+    return {
+        "wersja_seedu": s["wersja"],
+        "opis": s["opis"],
+        "klasy": len({r["klasa"] for r in s["requirements"]}),
+        "nauczyciele": len({r["nauczyciel"] for r in s["requirements"]}),
+        "sale": len(s["rooms"]),
+        "dzwonki": s["dzwonki"],
+        "lekcji_w_planie": len(_last_plan or []),
+    }
+
+
+@app.post("/api/plan/reset-startowy")
+def reset_startowy(_admin: Annotated[dict, Depends(admin_user)]) -> dict:
+    """Przywraca plan startowy z pliku (administrator); nie uruchamia solvera."""
+    global _last_plan, _last_days
+    st = load_starter_plan()
+    if not st:
+        raise HTTPException(status_code=404, detail="Brak pliku planu startowego.")
+    _last_plan, _last_days = st
+    return {"status": "przywrócono", "lekcji": len(_last_plan)}
 
 
 @app.get("/health")

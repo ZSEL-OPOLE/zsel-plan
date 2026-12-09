@@ -6,6 +6,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY solver/ solver/
 COPY api/ api/
+COPY data/ data/
 
 ENV PYTHONPATH=/app
 EXPOSE 8000
