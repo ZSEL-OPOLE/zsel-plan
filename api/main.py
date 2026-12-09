@@ -1,6 +1,7 @@
 """Plan lekcji ZSEL — FastAPI (OR-Tools CP-SAT solver + iCal export)."""
 
 from __future__ import annotations
+
 import sys
 from datetime import date
 from pathlib import Path
@@ -12,9 +13,10 @@ from prometheus_fastapi_instrumentator import Instrumentator
 
 # Upewnij się, że solver jest w PYTHONPATH
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from solver.solver import Instance, solve as _solve
-from api.models import LessonOut, SolveRequest, SolveResponse
 from api.ical import build_ical
+from api.models import LessonOut, SolveRequest, SolveResponse
+from solver.solver import Instance
+from solver.solver import solve as _solve
 
 app = FastAPI(
     title="ZSEL Plan Lekcji API",

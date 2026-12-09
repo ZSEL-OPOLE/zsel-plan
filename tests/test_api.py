@@ -15,12 +15,12 @@ ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
 # Resetuj globalny stan aplikacji przed importem
-import api.main as _main_module  # noqa: E402
+import api.main as _main_module
 
 _main_module._last_plan = None
 _main_module._last_days = []
 
-from api.main import app  # noqa: E402
+from api.main import app
 
 client = TestClient(app, raise_server_exceptions=True)
 

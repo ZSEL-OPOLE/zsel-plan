@@ -1,6 +1,7 @@
 """iCal (RFC 5545) export for timetable data."""
 
 from __future__ import annotations
+
 import uuid
 from datetime import date, timedelta
 

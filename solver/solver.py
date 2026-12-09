@@ -14,7 +14,9 @@ Miƒôkkie (soft, minimalizowane): okienka klas, >1 ta sama lekcja dziennie, nier√
 """
 
 from __future__ import annotations
+
 from dataclasses import dataclass, field
+
 from ortools.sat.python import cp_model
 
 

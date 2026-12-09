@@ -13,9 +13,8 @@ import pytest
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
-from api.models import RequirementIn, SolveRequest  # noqa: E402
-from solver.solver import Instance  # noqa: E402
-
+from api.models import RequirementIn, SolveRequest
+from solver.solver import Instance
 
 # ---------------------------------------------------------------------------
 # Fixtures: minimalne dane do SolveRequest

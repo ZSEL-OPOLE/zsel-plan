@@ -46,7 +46,7 @@ jobs:
           cache-dependency-path: requirements.txt
 
       - name: Install deps + ruff
-        run: pip install ruff -r requirements.txt
+        run: pip install "ruff==0.17.6" -r requirements.txt
 
       - name: Ruff lint
         run: ruff check . --output-format=github
