@@ -12,8 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
-from api.ical import PERIOD_TIMES, build_ical, _fold  # noqa: E402
-
+from api.ical import PERIOD_TIMES, _fold, build_ical
 
 # ===========================================================================
 # Testy struktury kalendarza

@@ -6,18 +6,17 @@ ograniczenia sali, wydajność, INFEASIBLE.
 
 from __future__ import annotations
 
-import time
 import sys
-from pathlib import Path
+import time
 from collections import defaultdict
+from pathlib import Path
 
 import pytest
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
-from solver.solver import Instance, solve  # noqa: E402
-
+from solver.solver import Instance, solve
 
 # ===========================================================================
 # Pomocnicze funkcje
@@ -200,7 +199,7 @@ class TestHardConstraints:
             pytest.skip("Solver nie znalazł rozwiązania")
 
         klasa_slot_count: dict = defaultdict(int)
-        for (klasa, day_idx, period), _ in result.timetable.items():
+        for klasa, day_idx, period in result.timetable:
             klasa_slot_count[(klasa, day_idx, period)] += 1
 
         for key, count in klasa_slot_count.items():
@@ -334,7 +333,7 @@ class TestRoomConstraints:
         if result.status not in ("OPTIMAL", "FEASIBLE"):
             pytest.skip("Solver nie znalazł rozwiązania")
 
-        for (klasa, day_idx, period), (prz, naucz, sala) in result.timetable.items():
+        for prz, naucz, sala in result.timetable.values():
             if prz == "Fizyka":
                 assert sala == "Lab01", f"Fizyka powinna być w Lab01, jest w {sala}"
 
@@ -356,7 +355,7 @@ class TestRoomConstraints:
         if result.status not in ("OPTIMAL", "FEASIBLE"):
             pytest.skip("Solver nie znalazł rozwiązania")
 
-        for (klasa, day_idx, period), (prz, naucz, sala) in result.timetable.items():
+        for prz, naucz, sala in result.timetable.values():
             if prz == "Matematyka":
                 assert sala != "Lab01" or not inst.rooms.get("Lab01"), (
                     "Matematyka nie powinna być w Lab01 (sala dedykowana dla Fizyki)"
