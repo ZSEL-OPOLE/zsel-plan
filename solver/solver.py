@@ -66,32 +66,28 @@ def solve(inst: Instance, max_seconds: int = 30) -> Result:
             for r in allowed_rooms:
                 x[(i, s, r)] = m.NewBoolVar(f"x_{i}_{s}_{r}")
 
+    # indeksy (jednorazowo): unika O(|x|) na każde ograniczenie (cała szkoła = setki tys. zmiennych)
+    by_lesson: dict[int, list] = {}
+    by_class_slot: dict[tuple[str, int], list] = {}
+    by_teacher_slot: dict[tuple[str, int], list] = {}
+    by_room_slot: dict[tuple[str, int], list] = {}
+    for (i, s, r), v in x.items():
+        by_lesson.setdefault(i, []).append(v)
+        by_class_slot.setdefault((lessons[i][1], s), []).append(v)
+        by_teacher_slot.setdefault((lessons[i][3], s), []).append(v)
+        by_room_slot.setdefault((r, s), []).append(v)
+
     # każda godzina dokładnie raz
     for i, *_rest in lessons:
-        m.AddExactlyOne(v for (ii, s, r), v in x.items() if ii == i)
+        m.AddExactlyOne(by_lesson.get(i, []))
 
-    # klasa: max 1 lekcja na slot
-    for kl in {lesson[1] for lesson in lessons}:
-        for s in range(len(slots)):
-            m.Add(
-                sum(v for (i, ss, r), v in x.items() if ss == s and lessons[i][1] == kl)
-                <= 1
-            )
-    # nauczyciel: max 1 na slot
-    for naucz in {lesson[3] for lesson in lessons}:
-        for s in range(len(slots)):
-            m.Add(
-                sum(
-                    v
-                    for (i, ss, r), v in x.items()
-                    if ss == s and lessons[i][3] == naucz
-                )
-                <= 1
-            )
-    # sala: max 1 na slot
-    for r in rooms:
-        for s in range(len(slots)):
-            m.Add(sum(v for (i, ss, rr), v in x.items() if ss == s and rr == r) <= 1)
+    # klasa / nauczyciel / sala: max 1 na slot
+    for vs in by_class_slot.values():
+        m.Add(sum(vs) <= 1)
+    for vs in by_teacher_slot.values():
+        m.Add(sum(vs) <= 1)
+    for vs in by_room_slot.values():
+        m.Add(sum(vs) <= 1)
 
     # soft: ten sam przedmiot max 1x dziennie per klasa (kara za nadmiar)
     penalties = []
@@ -114,14 +110,7 @@ def solve(inst: Instance, max_seconds: int = 30) -> Result:
             for p_idx, p in enumerate(P):
                 s = d * len(P) + p_idx
                 b = m.NewBoolVar(f"busy_{kl}_{d}_{p}")
-                m.Add(
-                    b
-                    == sum(
-                        v
-                        for (i, ss, r), v in x.items()
-                        if ss == s and lessons[i][1] == kl
-                    )
-                )
+                m.Add(b == sum(by_class_slot.get((kl, s), [])))
                 busy[p_idx] = b
             first = m.NewIntVar(0, len(P), f"first_{kl}_{d}")
             last = m.NewIntVar(-1, len(P) - 1, f"last_{kl}_{d}")

@@ -1,0 +1,6989 @@
+{
+"wersja": "2026-12-09",
+"status": "FEASIBLE",
+"okienka": 0,
+"days": [
+"pon",
+"wt",
+"sr",
+"czw",
+"pt"
+],
+"lekcje": [
+{
+"klasa": "1ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "11"
+},
+{
+"klasa": "1ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "10"
+},
+{
+"klasa": "1ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-06",
+"sala": "39"
+},
+{
+"klasa": "1ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-06",
+"sala": "39"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "52"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "hist",
+"nauczyciel": "hist-03",
+"sala": "22"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "inf",
+"nauczyciel": "inf-02",
+"sala": "31"
+},
+{
+"klasa": "1ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "12"
+},
+{
+"klasa": "1ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "1ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "1ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "10"
+},
+{
+"klasa": "1ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-06",
+"sala": "e1"
+},
+{
+"klasa": "1ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "45"
+},
+{
+"klasa": "1ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "20"
+},
+{
+"klasa": "1ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g4"
+},
+{
+"klasa": "1ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g3"
+},
+{
+"klasa": "1ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "18"
+},
+{
+"klasa": "1ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "51"
+},
+{
+"klasa": "1at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-01",
+"sala": "47"
+},
+{
+"klasa": "1at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "1at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g4"
+},
+{
+"klasa": "1at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "edb",
+"nauczyciel": "edb-01",
+"sala": "16"
+},
+{
+"klasa": "1at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "52"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-01",
+"sala": "53"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "chem",
+"nauczyciel": "chem-01",
+"sala": "46"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "18"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "38"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "13"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "20"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "1at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "13"
+},
+{
+"klasa": "1at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "1at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "18"
+},
+{
+"klasa": "1at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "biz",
+"nauczyciel": "biz-01",
+"sala": "39"
+},
+{
+"klasa": "1at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "18"
+},
+{
+"klasa": "1at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "hist",
+"nauczyciel": "hist-01",
+"sala": "22"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-01",
+"sala": "13"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "48"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "inf",
+"nauczyciel": "inf-01",
+"sala": "13"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "52"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "11"
+},
+{
+"klasa": "1at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "biol",
+"nauczyciel": "biol-01",
+"sala": "44"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "geo",
+"nauczyciel": "geo-01",
+"sala": "21"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "51"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "23"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "niem",
+"nauczyciel": "niem-01",
+"sala": "43"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "hist",
+"nauczyciel": "hist-01",
+"sala": "13"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "19"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "48"
+},
+{
+"klasa": "1at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g3"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "e1"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "45"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "52"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "chem",
+"nauczyciel": "chem-01",
+"sala": "46"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-02",
+"sala": "47"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-02",
+"sala": "22"
+},
+{
+"klasa": "1bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "inf",
+"nauczyciel": "inf-02",
+"sala": "9"
+},
+{
+"klasa": "1bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "edb",
+"nauczyciel": "edb-01",
+"sala": "19"
+},
+{
+"klasa": "1bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-02",
+"sala": "47"
+},
+{
+"klasa": "1bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "14"
+},
+{
+"klasa": "1bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "49"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "hist",
+"nauczyciel": "hist-02",
+"sala": "22"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e1"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "17"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "biz",
+"nauczyciel": "biz-02",
+"sala": "20"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g4"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "19"
+},
+{
+"klasa": "1bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "geo",
+"nauczyciel": "geo-02",
+"sala": "19"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "niem",
+"nauczyciel": "niem-02",
+"sala": "53"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "39"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "48"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "51"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "12"
+},
+{
+"klasa": "1bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g4"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "20"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "51"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "niem",
+"nauczyciel": "niem-02",
+"sala": "53"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "18"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "biol",
+"nauczyciel": "biol-01",
+"sala": "44"
+},
+{
+"klasa": "1bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g2"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "chem",
+"nauczyciel": "chem-01",
+"sala": "46"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-03",
+"sala": "53"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "52"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g3"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "48"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-03",
+"sala": "19"
+},
+{
+"klasa": "1ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "geo",
+"nauczyciel": "geo-03",
+"sala": "21"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "51"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "20"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "biz",
+"nauczyciel": "biz-03",
+"sala": "20"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "45"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-03",
+"sala": "22"
+},
+{
+"klasa": "1ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g2"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "12"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "niem",
+"nauczyciel": "niem-03",
+"sala": "53"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "38"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "20"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-03",
+"sala": "47"
+},
+{
+"klasa": "1ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "inf",
+"nauczyciel": "inf-01",
+"sala": "42"
+},
+{
+"klasa": "1ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "1ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g1"
+},
+{
+"klasa": "1ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "25"
+},
+{
+"klasa": "1ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "14"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-03",
+"sala": "47"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "biol",
+"nauczyciel": "biol-01",
+"sala": "44"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "edb",
+"nauczyciel": "edb-01",
+"sala": "19"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "52"
+},
+{
+"klasa": "1ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "13"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "geo",
+"nauczyciel": "geo-01",
+"sala": "21"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "18"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "11"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "25"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "17"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "14"
+},
+{
+"klasa": "1dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "inf",
+"nauczyciel": "inf-02",
+"sala": "9"
+},
+{
+"klasa": "1dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "50"
+},
+{
+"klasa": "1dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "edb",
+"nauczyciel": "edb-01",
+"sala": "16"
+},
+{
+"klasa": "1dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "28"
+},
+{
+"klasa": "1dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-04",
+"sala": "18"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g4"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "20"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-04",
+"sala": "47"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "48"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "niem",
+"nauczyciel": "niem-04",
+"sala": "53"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "30"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "50"
+},
+{
+"klasa": "1dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "20"
+},
+{
+"klasa": "1dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "hist",
+"nauczyciel": "hist-04",
+"sala": "22"
+},
+{
+"klasa": "1dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "niem",
+"nauczyciel": "niem-04",
+"sala": "43"
+},
+{
+"klasa": "1dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "50"
+},
+{
+"klasa": "1dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "45"
+},
+{
+"klasa": "1dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "15"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "42"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "hist",
+"nauczyciel": "hist-04",
+"sala": "22"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "15"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "biz",
+"nauczyciel": "biz-01",
+"sala": "39"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "chem",
+"nauczyciel": "chem-01",
+"sala": "46"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "biol",
+"nauczyciel": "biol-01",
+"sala": "44"
+},
+{
+"klasa": "1dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g4"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "19"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "50"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "edb",
+"nauczyciel": "edb-01",
+"sala": "16"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "biol",
+"nauczyciel": "biol-01",
+"sala": "44"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "hist",
+"nauczyciel": "hist-05",
+"sala": "14"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "23"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "40"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "10"
+},
+{
+"klasa": "1et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "niem",
+"nauczyciel": "niem-05",
+"sala": "43"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-05",
+"sala": "43"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-01",
+"sala": "10"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "20"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "geo",
+"nauczyciel": "geo-02",
+"sala": "14"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "biz",
+"nauczyciel": "biz-02",
+"sala": "39"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "14"
+},
+{
+"klasa": "1et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "18"
+},
+{
+"klasa": "1et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "chem",
+"nauczyciel": "chem-01",
+"sala": "46"
+},
+{
+"klasa": "1et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "inf",
+"nauczyciel": "inf-01",
+"sala": "9"
+},
+{
+"klasa": "1et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "48"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "18"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "hist",
+"nauczyciel": "hist-05",
+"sala": "18"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "14"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "11"
+},
+{
+"klasa": "1et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "38"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-01",
+"sala": "47"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "38"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "15"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "48"
+},
+{
+"klasa": "1et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "23"
+},
+{
+"klasa": "2ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "11"
+},
+{
+"klasa": "2ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-07",
+"sala": "13"
+},
+{
+"klasa": "2ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-07",
+"sala": "39"
+},
+{
+"klasa": "2ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "2ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g3"
+},
+{
+"klasa": "2ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "2ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-07",
+"sala": "39"
+},
+{
+"klasa": "2ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "13"
+},
+{
+"klasa": "2ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "14"
+},
+{
+"klasa": "2ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "2ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "2ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "19"
+},
+{
+"klasa": "2ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "40"
+},
+{
+"klasa": "2ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-07",
+"sala": "13"
+},
+{
+"klasa": "2ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "2ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "38"
+},
+{
+"klasa": "2ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "20"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "15"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-02",
+"sala": "13"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "biz",
+"nauczyciel": "biz-03",
+"sala": "18"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "48"
+},
+{
+"klasa": "2at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "23"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "niem",
+"nauczyciel": "niem-06",
+"sala": "20"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "20"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "48"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "8"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "14"
+},
+{
+"klasa": "2at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "12"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "18"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g2"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "hist",
+"nauczyciel": "hist-01",
+"sala": "22"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "23"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "niem",
+"nauczyciel": "niem-06",
+"sala": "19"
+},
+{
+"klasa": "2at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "8"
+},
+{
+"klasa": "2at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "8"
+},
+{
+"klasa": "2at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "13"
+},
+{
+"klasa": "2at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "19"
+},
+{
+"klasa": "2at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g2"
+},
+{
+"klasa": "2at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "13"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "geo",
+"nauczyciel": "geo-03",
+"sala": "14"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "hist",
+"nauczyciel": "hist-01",
+"sala": "19"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-02",
+"sala": "19"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g4"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "51"
+},
+{
+"klasa": "2at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "45"
+},
+{
+"klasa": "2aw",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "13"
+},
+{
+"klasa": "2aw",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g3"
+},
+{
+"klasa": "2aw",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "e1"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "39"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g3"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "52"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2aw",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "2aw",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "13"
+},
+{
+"klasa": "2aw",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "13"
+},
+{
+"klasa": "2aw",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2aw",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "11"
+},
+{
+"klasa": "2aw",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "2aw",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "2aw",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e1"
+},
+{
+"klasa": "2aw",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-01",
+"sala": "e1"
+},
+{
+"klasa": "2aw",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "14"
+},
+{
+"klasa": "2aw",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "18"
+},
+{
+"klasa": "2aw",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g1"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g1"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "19"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "10"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "49"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "11"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-02",
+"sala": "10"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "2bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "20"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "10"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-03",
+"sala": "13"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "50"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g3"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "2bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-02",
+"sala": "e2"
+},
+{
+"klasa": "2bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "20"
+},
+{
+"klasa": "2bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-07",
+"sala": "53"
+},
+{
+"klasa": "2bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g4"
+},
+{
+"klasa": "2bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "40"
+},
+{
+"klasa": "2bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-02",
+"sala": "22"
+},
+{
+"klasa": "2bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "geo",
+"nauczyciel": "geo-01",
+"sala": "21"
+},
+{
+"klasa": "2bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "52"
+},
+{
+"klasa": "2bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "biz",
+"nauczyciel": "biz-01",
+"sala": "39"
+},
+{
+"klasa": "2bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "hist",
+"nauczyciel": "hist-02",
+"sala": "19"
+},
+{
+"klasa": "2bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "17"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e2"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "38"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "13"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "45"
+},
+{
+"klasa": "2bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "niem",
+"nauczyciel": "niem-07",
+"sala": "53"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "42"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "51"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "48"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "27"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "niem",
+"nauczyciel": "niem-01",
+"sala": "20"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "biz",
+"nauczyciel": "biz-02",
+"sala": "19"
+},
+{
+"klasa": "2ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g3"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "26"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "geo",
+"nauczyciel": "geo-02",
+"sala": "10"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "42"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "48"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "19"
+},
+{
+"klasa": "2ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "19"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "19"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "13"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "45"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "51"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "18"
+},
+{
+"klasa": "2ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-04",
+"sala": "47"
+},
+{
+"klasa": "2ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-01",
+"sala": "43"
+},
+{
+"klasa": "2ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "27"
+},
+{
+"klasa": "2ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "52"
+},
+{
+"klasa": "2ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-03",
+"sala": "22"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "26"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "49"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "11"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "25"
+},
+{
+"klasa": "2ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "hist",
+"nauczyciel": "hist-03",
+"sala": "20"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "9"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "geo",
+"nauczyciel": "geo-03",
+"sala": "21"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "38"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "15"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "42"
+},
+{
+"klasa": "2dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "42"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g4"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "18"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "hist",
+"nauczyciel": "hist-04",
+"sala": "22"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "biz",
+"nauczyciel": "biz-03",
+"sala": "39"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "fiz",
+"nauczyciel": "fiz-01",
+"sala": "47"
+},
+{
+"klasa": "2dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "38"
+},
+{
+"klasa": "2dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g1"
+},
+{
+"klasa": "2dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "45"
+},
+{
+"klasa": "2dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "12"
+},
+{
+"klasa": "2dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "31"
+},
+{
+"klasa": "2dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "niem",
+"nauczyciel": "niem-02",
+"sala": "53"
+},
+{
+"klasa": "2dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "45"
+},
+{
+"klasa": "2dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "13"
+},
+{
+"klasa": "2dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "10"
+},
+{
+"klasa": "2dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "42"
+},
+{
+"klasa": "2dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "niem",
+"nauczyciel": "niem-02",
+"sala": "43"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "9"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g1"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "17"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "9"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "49"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "hist",
+"nauczyciel": "hist-04",
+"sala": "22"
+},
+{
+"klasa": "2dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "3ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "3ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e2"
+},
+{
+"klasa": "3ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-08",
+"sala": "e1"
+},
+{
+"klasa": "3ab",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g2"
+},
+{
+"klasa": "3ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-08",
+"sala": "e1"
+},
+{
+"klasa": "3ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g2"
+},
+{
+"klasa": "3ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "3ab",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "10"
+},
+{
+"klasa": "3ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e2"
+},
+{
+"klasa": "3ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "3ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "10"
+},
+{
+"klasa": "3ab",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-08",
+"sala": "39"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e2"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "20"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g3"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "17"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-08",
+"sala": "39"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "11"
+},
+{
+"klasa": "3ab",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "49"
+},
+{
+"klasa": "3ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "3ab",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-08",
+"sala": "e2"
+},
+{
+"klasa": "3at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "niem",
+"nauczyciel": "niem-03",
+"sala": "43"
+},
+{
+"klasa": "3at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g1"
+},
+{
+"klasa": "3at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "23"
+},
+{
+"klasa": "3at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "3at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "8"
+},
+{
+"klasa": "3at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "3at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "48"
+},
+{
+"klasa": "3at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "23"
+},
+{
+"klasa": "3at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g1"
+},
+{
+"klasa": "3at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "hist",
+"nauczyciel": "hist-05",
+"sala": "22"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "52"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "19"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g4"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "10"
+},
+{
+"klasa": "3at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "45"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "wos",
+"nauczyciel": "wos-01",
+"sala": "14"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "14"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "8"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "12"
+},
+{
+"klasa": "3at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "19"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "48"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-03",
+"sala": "8"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "niem",
+"nauczyciel": "niem-03",
+"sala": "53"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "50"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "15"
+},
+{
+"klasa": "3at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "13"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "14"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "12"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "40"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-03",
+"sala": "e1"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "50"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "niem",
+"nauczyciel": "niem-04",
+"sala": "53"
+},
+{
+"klasa": "3bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-05",
+"sala": "25"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "19"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "19"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g4"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-03",
+"sala": "e1"
+},
+{
+"klasa": "3bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-05",
+"sala": "31"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g2"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "wos",
+"nauczyciel": "wos-02",
+"sala": "22"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "11"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-03",
+"sala": "e1"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "3bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "3bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "3bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "10"
+},
+{
+"klasa": "3bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "19"
+},
+{
+"klasa": "3bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "10"
+},
+{
+"klasa": "3bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "niem",
+"nauczyciel": "niem-04",
+"sala": "20"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "19"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "14"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "14"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "10"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "11"
+},
+{
+"klasa": "3bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "hist",
+"nauczyciel": "hist-01",
+"sala": "22"
+},
+{
+"klasa": "3ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "31"
+},
+{
+"klasa": "3ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "niem",
+"nauczyciel": "niem-05",
+"sala": "41"
+},
+{
+"klasa": "3ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "3ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "hist",
+"nauczyciel": "hist-02",
+"sala": "22"
+},
+{
+"klasa": "3ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "14"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "49"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "17"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "10"
+},
+{
+"klasa": "3ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "niem",
+"nauczyciel": "niem-05",
+"sala": "10"
+},
+{
+"klasa": "3ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "31"
+},
+{
+"klasa": "3ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "3ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "20"
+},
+{
+"klasa": "3ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "9"
+},
+{
+"klasa": "3ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "25"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "31"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "9"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "48"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "9"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "31"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g3"
+},
+{
+"klasa": "3ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "52"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "42"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "14"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-06",
+"sala": "42"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "20"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "wos",
+"nauczyciel": "wos-03",
+"sala": "22"
+},
+{
+"klasa": "3ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "52"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "18"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g4"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "17"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "niem",
+"nauczyciel": "niem-06",
+"sala": "43"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "38"
+},
+{
+"klasa": "4at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "4at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "45"
+},
+{
+"klasa": "4at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "10"
+},
+{
+"klasa": "4at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "8"
+},
+{
+"klasa": "4at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "50"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "8"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "8"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "23"
+},
+{
+"klasa": "4at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "8"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "14"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g4"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "45"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "20"
+},
+{
+"klasa": "4at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "4at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-04",
+"sala": "18"
+},
+{
+"klasa": "4at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "19"
+},
+{
+"klasa": "4at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "12"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "13"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "18"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "niem",
+"nauczyciel": "niem-07",
+"sala": "53"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g3"
+},
+{
+"klasa": "4bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-04",
+"sala": "e2"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "40"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "e1"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-04",
+"sala": "e2"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g1"
+},
+{
+"klasa": "4bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "15"
+},
+{
+"klasa": "4bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "8"
+},
+{
+"klasa": "4bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "11"
+},
+{
+"klasa": "4bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-04",
+"sala": "e2"
+},
+{
+"klasa": "4bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "18"
+},
+{
+"klasa": "4bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "49"
+},
+{
+"klasa": "4bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g4"
+},
+{
+"klasa": "4bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "13"
+},
+{
+"klasa": "4bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "14"
+},
+{
+"klasa": "4bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-04",
+"sala": "e2"
+},
+{
+"klasa": "4bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "49"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "11"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "52"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-04",
+"sala": "e2"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "18"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-02",
+"sala": "20"
+},
+{
+"klasa": "4bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-02",
+"sala": "14"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g3"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "27"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "13"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "31"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "11"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "49"
+},
+{
+"klasa": "4ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "48"
+},
+{
+"klasa": "4ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "26"
+},
+{
+"klasa": "4ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "19"
+},
+{
+"klasa": "4ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "48"
+},
+{
+"klasa": "4ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "27"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "9"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "26"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "26"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "31"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "niem",
+"nauczyciel": "niem-01",
+"sala": "43"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "52"
+},
+{
+"klasa": "4ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "12"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g3"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "17"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "9"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "15"
+},
+{
+"klasa": "4ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "20"
+},
+{
+"klasa": "4ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-02",
+"sala": "27"
+},
+{
+"klasa": "4ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "51"
+},
+{
+"klasa": "4ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g2"
+},
+{
+"klasa": "4ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "31"
+},
+{
+"klasa": "4ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-07",
+"sala": "42"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "30"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "10"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "9"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "28"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "52"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "12"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "31"
+},
+{
+"klasa": "4dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "31"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "17"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "niem",
+"nauczyciel": "niem-02",
+"sala": "53"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g1"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "12"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "25"
+},
+{
+"klasa": "4dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "49"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "19"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "25"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "9"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "10"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "48"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "51"
+},
+{
+"klasa": "4dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "15"
+},
+{
+"klasa": "4dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "9"
+},
+{
+"klasa": "4dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "30"
+},
+{
+"klasa": "4dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g2"
+},
+{
+"klasa": "4dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "14"
+},
+{
+"klasa": "4dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "13"
+},
+{
+"klasa": "4dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "9"
+},
+{
+"klasa": "4dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-08",
+"sala": "9"
+},
+{
+"klasa": "4dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "48"
+},
+{
+"klasa": "4et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "31"
+},
+{
+"klasa": "4et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "45"
+},
+{
+"klasa": "4et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "18"
+},
+{
+"klasa": "4et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "4et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "30"
+},
+{
+"klasa": "4et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "13"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "42"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "42"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "42"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "42"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "52"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g3"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "niem",
+"nauczyciel": "niem-03",
+"sala": "53"
+},
+{
+"klasa": "4et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "40"
+},
+{
+"klasa": "4et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g2"
+},
+{
+"klasa": "4et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "42"
+},
+{
+"klasa": "4et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-01",
+"sala": "40"
+},
+{
+"klasa": "4et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "52"
+},
+{
+"klasa": "4et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "12"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-01",
+"sala": "50"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "10"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-01",
+"sala": "9"
+},
+{
+"klasa": "4et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "4ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "23"
+},
+{
+"klasa": "4ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "13"
+},
+{
+"klasa": "4ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "13"
+},
+{
+"klasa": "4ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "38"
+},
+{
+"klasa": "4ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "11"
+},
+{
+"klasa": "4ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "4ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "51"
+},
+{
+"klasa": "4ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "4ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g2"
+},
+{
+"klasa": "4ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "23"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "45"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "niem",
+"nauczyciel": "niem-04",
+"sala": "53"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "mat",
+"nauczyciel": "mat-02",
+"sala": "19"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "18"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "4ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "4ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "4ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "23"
+},
+{
+"klasa": "4ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "13"
+},
+{
+"klasa": "4ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "19"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "23"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-04",
+"sala": "g4"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "20"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-02",
+"sala": "48"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "23"
+},
+{
+"klasa": "4ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-02",
+"sala": "24"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "23"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "23"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "10"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "52"
+},
+{
+"klasa": "5at",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g2"
+},
+{
+"klasa": "5at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "10"
+},
+{
+"klasa": "5at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "18"
+},
+{
+"klasa": "5at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "13"
+},
+{
+"klasa": "5at",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "5at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "10"
+},
+{
+"klasa": "5at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "40"
+},
+{
+"klasa": "5at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "20"
+},
+{
+"klasa": "5at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "20"
+},
+{
+"klasa": "5at",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "19"
+},
+{
+"klasa": "5at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "5at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "23"
+},
+{
+"klasa": "5at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-05",
+"sala": "g4"
+},
+{
+"klasa": "5at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "ang",
+"nauczyciel": "ang-03",
+"sala": "17"
+},
+{
+"klasa": "5at",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "8"
+},
+{
+"klasa": "5at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "20"
+},
+{
+"klasa": "5at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "19"
+},
+{
+"klasa": "5at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "mat",
+"nauczyciel": "mat-03",
+"sala": "52"
+},
+{
+"klasa": "5at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "zaw_mech",
+"nauczyciel": "zaw_mech-01",
+"sala": "20"
+},
+{
+"klasa": "5at",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "10"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "19"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-05",
+"sala": "39"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "19"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "5bt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "45"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-05",
+"sala": "e2"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "13"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "5bt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "48"
+},
+{
+"klasa": "5bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "14"
+},
+{
+"klasa": "5bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-05",
+"sala": "18"
+},
+{
+"klasa": "5bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "8"
+},
+{
+"klasa": "5bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e2"
+},
+{
+"klasa": "5bt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-04",
+"sala": "13"
+},
+{
+"klasa": "5bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_el",
+"nauczyciel": "zaw_el-05",
+"sala": "e1"
+},
+{
+"klasa": "5bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "12"
+},
+{
+"klasa": "5bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "5bt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "zaw_elektron",
+"nauczyciel": "zaw_elektron-01",
+"sala": "e1"
+},
+{
+"klasa": "5bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "wf",
+"nauczyciel": "wf-06",
+"sala": "g4"
+},
+{
+"klasa": "5bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "zaw_masz",
+"nauczyciel": "zaw_masz-01",
+"sala": "13"
+},
+{
+"klasa": "5bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-04",
+"sala": "10"
+},
+{
+"klasa": "5bt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-05",
+"sala": "15"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "48"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "g4"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "30"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "5ct",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "52"
+},
+{
+"klasa": "5ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "5ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "42"
+},
+{
+"klasa": "5ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "19"
+},
+{
+"klasa": "5ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "11"
+},
+{
+"klasa": "5ct",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "30"
+},
+{
+"klasa": "5ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "48"
+},
+{
+"klasa": "5ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "5ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "42"
+},
+{
+"klasa": "5ct",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "38"
+},
+{
+"klasa": "5ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "12"
+},
+{
+"klasa": "5ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "25"
+},
+{
+"klasa": "5ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "5ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "16"
+},
+{
+"klasa": "5ct",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-05",
+"sala": "48"
+},
+{
+"klasa": "5ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "zaw_tele",
+"nauczyciel": "zaw_tele-01",
+"sala": "27"
+},
+{
+"klasa": "5ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "wf",
+"nauczyciel": "wf-07",
+"sala": "10"
+},
+{
+"klasa": "5ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-01",
+"sala": "10"
+},
+{
+"klasa": "5ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-02",
+"sala": "19"
+},
+{
+"klasa": "5ct",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-05",
+"sala": "18"
+},
+{
+"klasa": "5dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "5dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "5dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g2"
+},
+{
+"klasa": "5dt",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "30"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "9"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "14"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "14"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "31"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "49"
+},
+{
+"klasa": "5dt",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "42"
+},
+{
+"klasa": "5dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "19"
+},
+{
+"klasa": "5dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "31"
+},
+{
+"klasa": "5dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "40"
+},
+{
+"klasa": "5dt",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 6,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "13"
+},
+{
+"klasa": "5dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "15"
+},
+{
+"klasa": "5dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "42"
+},
+{
+"klasa": "5dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "25"
+},
+{
+"klasa": "5dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "48"
+},
+{
+"klasa": "5dt",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "9"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 1,
+"przedmiot": "ang",
+"nauczyciel": "ang-06",
+"sala": "40"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "18"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-03",
+"sala": "42"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "pol",
+"nauczyciel": "pol-02",
+"sala": "20"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-01",
+"sala": "g1"
+},
+{
+"klasa": "5dt",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-06",
+"sala": "52"
+},
+{
+"klasa": "5et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "15"
+},
+{
+"klasa": "5et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "18"
+},
+{
+"klasa": "5et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "38"
+},
+{
+"klasa": "5et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g1"
+},
+{
+"klasa": "5et",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "48"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 1,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "48"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "13"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "9"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 6,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "25"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "30"
+},
+{
+"klasa": "5et",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 9,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "52"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 1,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "31"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "14"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "20"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 5,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "28"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 7,
+"przedmiot": "wf",
+"nauczyciel": "wf-02",
+"sala": "g4"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-07",
+"sala": "13"
+},
+{
+"klasa": "5et",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 9,
+"przedmiot": "ang",
+"nauczyciel": "ang-07",
+"sala": "18"
+},
+{
+"klasa": "5et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 3,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "9"
+},
+{
+"klasa": "5et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 4,
+"przedmiot": "rel",
+"nauczyciel": "rel-01",
+"sala": "10"
+},
+{
+"klasa": "5et",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "12"
+},
+{
+"klasa": "5et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "pol",
+"nauczyciel": "pol-03",
+"sala": "12"
+},
+{
+"klasa": "5et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 7,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "42"
+},
+{
+"klasa": "5et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 8,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "14"
+},
+{
+"klasa": "5et",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "zaw_inf",
+"nauczyciel": "zaw_inf-04",
+"sala": "31"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 2,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 3,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "12"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 7,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "18"
+},
+{
+"klasa": "5ft",
+"dzien": "pon",
+"dzien_idx": 0,
+"okres": 8,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "g2"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 2,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "11"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 3,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "23"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 4,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "14"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 5,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 7,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "wt",
+"dzien_idx": 1,
+"okres": 8,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "52"
+},
+{
+"klasa": "5ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 2,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "sr",
+"dzien_idx": 2,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "40"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 1,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "50"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 5,
+"przedmiot": "wf",
+"nauczyciel": "wf-03",
+"sala": "20"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 6,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 7,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "18"
+},
+{
+"klasa": "5ft",
+"dzien": "czw",
+"dzien_idx": 3,
+"okres": 8,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "16"
+},
+{
+"klasa": "5ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 2,
+"przedmiot": "mat",
+"nauczyciel": "mat-08",
+"sala": "52"
+},
+{
+"klasa": "5ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 4,
+"przedmiot": "ang",
+"nauczyciel": "ang-08",
+"sala": "45"
+},
+{
+"klasa": "5ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 5,
+"przedmiot": "zaw_auto",
+"nauczyciel": "zaw_auto-01",
+"sala": "24"
+},
+{
+"klasa": "5ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 6,
+"przedmiot": "pol",
+"nauczyciel": "pol-04",
+"sala": "15"
+},
+{
+"klasa": "5ft",
+"dzien": "pt",
+"dzien_idx": 4,
+"okres": 9,
+"przedmiot": "rel",
+"nauczyciel": "rel-02",
+"sala": "10"
+}
+]
+}
