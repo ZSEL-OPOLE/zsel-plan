@@ -14,8 +14,10 @@ from fastapi.testclient import TestClient
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
-import api.auth as auth  # noqa: E402
-import api.main as main  # noqa: E402
+from api import (
+    auth,
+    main,
+)
 
 ISSUER = "https://login.zsel.opole.pl/application/o/plan-lekcji/"
 AUD = "plan-lekcji"
