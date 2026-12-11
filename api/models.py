@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class RequirementIn(BaseModel):
@@ -21,7 +21,7 @@ class SolveRequest(BaseModel):
     rooms: dict[str, list[str]]  # sala -> lista dozwolonych przedmiotów ([] = dowolne)
     requirements: list[RequirementIn]
     teacher_unavail: list[TeacherUnavailIn] = []
-    max_seconds: int = 60
+    max_seconds: int = Field(default=60, ge=1, le=300)
 
 
 class LessonOut(BaseModel):

@@ -5,10 +5,14 @@ Zawiera: minimalne i bardziej złożone SolveRequest, przykładowe lekcje, insta
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
 import pytest
+
+# Testy domyslnie bez uwierzytelniania (stare testy API); tests/test_auth.py wlacza je jawnie.
+os.environ.setdefault("PLAN_AUTH_DISABLED", "1")
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))

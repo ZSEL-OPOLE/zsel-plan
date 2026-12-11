@@ -21,6 +21,7 @@ import urllib.request
 import urllib.parse
 import json
 import base64
+import os
 
 CALENDAR_COLOR = "#1E88E5"  # niebieski — plan lekcji
 
@@ -59,6 +60,10 @@ def subscribe_class_calendar(
     cal_name = f"Plan {klasa}"
     cal_id = f"plan-{klasa.lower()}"
     ical_url = f"{plan_base}/api/plan/ical/klasa/{urllib.parse.quote(klasa)}?rok_start={rok_start}"
+    # API planu wymaga uwierzytelnienia; kalendarze nie wysylaja Bearer, wiec token w URL (PLAN_ICAL_TOKEN)
+    ical_token = os.environ.get("PLAN_ICAL_TOKEN")
+    if ical_token:
+        ical_url += f"&token={urllib.parse.quote(ical_token)}"
 
     # Create calendar via MKCALENDAR (CalDAV)
     caldav_base = f"{nc_base}/remote.php/dav/calendars/{nc_user}"
@@ -110,7 +115,7 @@ def main() -> None:
     ap.add_argument("--nc-pass", required=True, help="Hasło Nextcloud")
     ap.add_argument("--plan-url", required=True, help="Plan API base URL, np. https://plan.zsel.opole.pl")
     ap.add_argument("--rok-start", default="2026-09-01", help="Pierwszy poniedziałek roku szkolnego (YYYY-MM-DD)")
-    ap.add_argument("--klasy", nargs="*", help="Lista klas (domyślnie: pobierz z /api/plan/klasy)")
+    ap.add_argument("--klasy", nargs="*", help="Lista klas (domyślnie: pobierz z /api/plan/klasy — wymaga dostępu bez tokenu, więc zwykle podaj --klasy)")
     args = ap.parse_args()
 
     auth = base64.b64encode(f"{args.nc_user}:{args.nc_pass}".encode()).decode()
